@@ -10,6 +10,7 @@ It acts as a lightweight navigation hub for self-built web tools.
 - [Postcard Maker](https://128116.xyz/postcard-maker/)
 - [Serbia Lotto](https://128116.xyz/serbia-lotto/)
 - [Screenplay → EPUB](https://128116.xyz/screenplay-to-epub/)
+- [Google 工具检索手册](https://128116.xyz/google-protocol/)
 
 ## Deployment
 
